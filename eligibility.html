@@ -110,8 +110,8 @@
     <main id="main-content" class="main-content">
       <section class="page-hero">
         <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">होम</a> › <span>Eligibility / पात्रता जांचें</span></nav>
-        <h1>CM Kamal Yojana UP Eligibility 2026</h1>
-        <p>नीचे दिए गए इंटरैक्टिव पात्रता चेकर से तुरंत जानें कि आप CM Kamal Yojana UP 2026 के लिए पात्र हैं या नहीं। साथ ही प्राथमिकता समूहों और अयोग्यता नियमों को विस्तार से समझें।</p>
+        <h1>CM Kamal Yojana UP Eligibility 2026 — पात्रता नियम व लाइव चेकर</h1>
+        <p><strong>1 जनवरी 2027</strong> तक 18–60 वर्ष आयु मानदंड, श्रेणी-वार पात्रता तालिका, 'परिवार' की परिभाषा, पति विवरण नियम और तुरंत जांच करने वाला इंटरैक्टिव Eligibility Checker।</p>
       </section>
 
       <section id="checker" class="section-card reveal">
@@ -121,8 +121,8 @@
             <div class="checker-grid">
               <div class="form-field"><label for="e-resident">1. क्या आप उत्तर प्रदेश की स्थायी निवासी हैं?</label><select id="e-resident" name="resident" required><option value="yes">हाँ (Yes)</option><option value="no">नहीं (No)</option></select></div>
               <div class="form-field"><label for="e-gender">2. लिंग (Gender)</label><select id="e-gender" name="gender" required><option value="female">महिला (Female)</option><option value="other">पुरुष / अन्य</option></select></div>
-              <div class="form-field"><label for="e-age">3. आपकी आयु (वर्ष में)</label><input type="number" id="e-age" name="age" min="1" max="110" value="30" required /></div>
-              <div class="form-field"><label for="e-voter">4. क्या UP Voter ID (EPIC) बना है?</label><select id="e-voter" name="voter" required><option value="yes">हाँ, बना है</option><option value="no">नहीं / आवेदन प्रक्रिया में</option></select></div>
+              <div class="form-field"><label for="e-age">3. आपकी आयु (1 जनवरी 2027 को, वर्ष में)</label><input type="number" id="e-age" name="age" min="1" max="110" value="30" required /></div>
+              <div class="form-field"><label for="e-voter">4. क्या UP Voter ID (EPIC) / Form-6 रसीद है?</label><select id="e-voter" name="voter" required><option value="yes">हाँ, बना है / Form-6 रसीद है</option><option value="no">नहीं</option></select></div>
               <div class="form-field"><label for="e-gov">5. क्या आप नियमित सरकारी कर्मचारी हैं?</label><select id="e-gov" name="gov_emp" required><option value="no">नहीं</option><option value="yes">हाँ</option></select></div>
               <div class="form-field"><label for="e-tax">6. क्या आप या पति आयकरदाता (Taxpayer) हैं?</label><select id="e-tax" name="taxpayer" required><option value="no">नहीं</option><option value="yes">हाँ</option></select></div>
               <div class="form-field"><label for="e-fam">7. क्या परिवार की अन्य महिला पहले ही आवेदन कर चुकी है?</label><select id="e-fam" name="family_applied" required><option value="no">नहीं</option><option value="yes">हाँ</option></select></div>
@@ -132,31 +132,57 @@
             <div class="checker-result" data-eligibility-result role="status" aria-live="polite"></div>
           </form>
         </div>
-        <div class="callout info"><strong>डिस्क्लेमर:</strong> यह टूल केवल प्राथमिक स्व-जांच के लिए है। यह कोई व्यक्तिगत डेटा सर्वर पर सेव नहीं करता।</div>
+        <div class="callout info"><strong>डिस्क्लेमर:</strong> यह टूल केवल प्राथमिक स्व-जांच के लिए है और कोई व्यक्तिगत डेटा सर्वर पर सेव नहीं करता। अंतिम सत्यापन <strong>cmkamal.up.gov.in</strong> द्वारा किया जाता है।</div>
       </section>
 
       <section class="section-card reveal">
-        <div class="section-head"><div><span class="section-eyebrow">📋 विस्तृत नियम</span><h2>पात्रता बनाम अयोग्यता (Eligible vs Exclusions)</h2></div></div>
+        <div class="section-head"><div><span class="section-eyebrow">📋 श्रेणी-वार तालिका</span><h2>Category-Wise Eligibility Matrix (कौन पात्र, कौन नहीं?)</h2></div></div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>महिला श्रेणी (Category)</th><th>पात्रता स्थिति</th><th>विशेष टिप्पणी</th></tr></thead>
+            <tbody>
+              <tr><td class="key-col">गृहिणी / सामान्य महिला (18–60 वर्ष)</td><td><span class="badge badge-green">✓ पात्र</span></td><td>UP मतदाता सूची में नाम व Family ID अनिवार्य।</td></tr>
+              <tr><td class="key-col">अविवाहित युवती (18+ वर्ष)</td><td><span class="badge badge-green">✓ पात्र</span></td><td>1 जनवरी 2027 तक 18 वर्ष पूर्ण होनी चाहिए।</td></tr>
+              <tr><td class="key-col">विधवा / निराश्रित / दिव्यांग पेंशनभोगी</td><td><span class="badge badge-green">✓ पात्र</span></td><td>प्राथमिकता श्रेणी में शामिल।</td></tr>
+              <tr><td class="key-col">स्वयं सहायता समूह (SHG) सदस्य</td><td><span class="badge badge-green">✓ पात्र</span></td><td>बैंक लिंकेज व समूह ऋण में लाभ।</td></tr>
+              <tr><td class="key-col">BC सखी / विद्युत सखी / संविदा कर्मी</td><td><span class="badge badge-green">✓ पात्र</span></td><td>गैर-नियमित/मानदेय/आउटसोर्स महिला कर्मी पात्र।</td></tr>
+              <tr><td class="key-col">नियमित (स्थायी) सरकारी कर्मचारी</td><td><span class="badge badge-red">✕ अपात्र</span></td><td>केंद्र या राज्य सरकार की स्थायी नौकरी वाली महिलाएं बाहर।</td></tr>
+              <tr><td class="key-col">आयकरदाता (स्वयं या पति)</td><td><span class="badge badge-red">✕ अपात्र</span></td><td>इनकम टैक्स देने वाला परिवार योजना से बाहर है।</td></tr>
+              <tr><td class="key-col">निर्वाचित जनप्रतिनिधि / जीवनसाथी</td><td><span class="badge badge-red">✕ अपात्र</span></td><td>दिशानिर्देश अनुसार चयनित प्रतिनिधि अपात्र।</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section-card reveal">
+        <div class="section-head"><div><span class="section-eyebrow">👨‍👩‍👧 परिवार नियम</span><h2>"एक परिवार, एक महिला" का सही अर्थ समझें</h2></div></div>
         <div class="two-col-grid">
           <div class="list-box eligible-box">
-            <h3>✅ पात्र श्रेणियां (Who Can Apply)</h3>
+            <h3>✅ परिवार इकाई (Family Unit)</h3>
             <ul class="check-list">
-              <li><span class="ico" style="color:var(--green);">✓</span><span>उत्तर प्रदेश की स्थायी महिला निवासी (18–60 वर्ष)।</span></li>
-              <li><span class="ico" style="color:var(--green);">✓</span><span>UP मतदाता सूची में पंजीकृत महिला (Voter ID / EPIC)।</span></li>
-              <li><span class="ico" style="color:var(--green);">✓</span><span>स्वयं सहायता समूह (SHG) से जुड़ी महिलाएं।</span></li>
-              <li><span class="ico" style="color:var(--green);">✓</span><span>विधवा, निराश्रित एवं दिव्यांग पेंशन लाभार्थी महिलाएं।</span></li>
-              <li><span class="ico" style="color:var(--green);">✓</span><span>BC सखी, विद्युत सखी, आंगनवाड़ी व संविदा/आउटसोर्स महिला कर्मी।</span></li>
+              <li><span class="ico" style="color:var(--green);">✓</span><span>सामान्यतः <strong>पति, पत्नी और उनके नाबालिग (अवयस्क) बच्चे</strong> एक परिवार माने जाते हैं।</span></li>
+              <li><span class="ico" style="color:var(--green);">✓</span><span>विवाहित महिलाओं के लिए ताज़ा पोर्टल अपडेट में <strong>पति का विवरण</strong> भरना अनिवार्य किया गया है।</span></li>
+              <li><span class="ico" style="color:var(--green);">✓</span><span>अविवाहित (18+), विधवा या पृथक महिला को लागू स्थिति चुनकर अपना सही विवरण दर्ज करना होता है।</span></li>
             </ul>
           </div>
           <div class="list-box excluded-box">
-            <h3>❌ अयोग्यता नियम (Who Cannot Apply)</h3>
+            <h3>❌ ये गलतियाँ न करें</h3>
             <ul class="check-list">
-              <li><span class="ico" style="color:var(--danger);">✕</span><span>नियमित/स्थायी सरकारी नौकरी वाली महिलाएं।</span></li>
-              <li><span class="ico" style="color:var(--danger);">✕</span><span>आयकर रिटर्न दाखिल करने वाली महिलाएं या जिनके पति आयकरदाता हों।</span></li>
-              <li><span class="ico" style="color:var(--danger);">✕</span><span>निर्वाचित जनप्रतिनिधि या उनके जीवनसाथी (लागू नियम अनुसार)।</span></li>
-              <li><span class="ico" style="color:var(--danger);">✕</span><span>एक ही परिवार की दूसरी महिला (पति, पत्नी व अवयस्क बच्चे = 1 परिवार)।</span></li>
+              <li><span class="ico" style="color:var(--danger);">✕</span><span>एक ही परिवार की दो महिलाओं का अलग-अलग फॉर्म न भरें — दोनों अस्वीकृत हो सकते हैं।</span></li>
+              <li><span class="ico" style="color:var(--danger);">✕</span><span>गलत आय या सरकारी नौकरी की स्थिति न छुपाएं — सत्यापन के दौरान Family ID व PAN/ITR डेटा मिलान हो सकता है।</span></li>
+              <li><span class="ico" style="color:var(--danger);">✕</span><span>यदि UP से बाहर की निवासी हैं तो आवेदन न करें।</span></li>
             </ul>
           </div>
+        </div>
+      </section>
+
+      <section class="section-card reveal">
+        <div class="section-head"><div><span class="section-eyebrow">❓ पात्रता प्रश्न</span><h2>Eligibility FAQ</h2></div></div>
+        <div class="faq-list">
+          <div class="faq-item open"><button type="button" class="faq-question" aria-expanded="true"><span>क्या बिना Voter ID कार्ड के सिर्फ़ Form-6 रसीद से आवेदन हो सकता है?</span><span class="faq-chevron">⌄</span></button><div class="faq-answer"><div class="faq-answer-inner"><div class="faq-answer-body">हाँ, यदि आपने नया वोटर बनने के लिए <strong>Form-6</strong> जमा किया है, तो उसकी रसीद / रेफरेंस नंबर की मदद से पंजीकरण किया जा सकता है।</div></div></div></div>
+          <div class="faq-item"><button type="button" class="faq-question" aria-expanded="false"><span>क्या किराये पर रहने वाली महिलाएं आवेदन कर सकती हैं?</span><span class="faq-chevron">⌄</span></button><div class="faq-answer"><div class="faq-answer-inner"><div class="faq-answer-body">यदि वे उत्तर प्रदेश की स्थायी निवासी हैं और उनका नाम UP की मतदाता सूची में दर्ज है (Voter ID व UP Family ID सहित), तो वे आवेदन कर सकती हैं।</div></div></div></div>
+          <div class="faq-item"><button type="button" class="faq-question" aria-expanded="false"><span>क्या पहले से किसी अन्य सरकारी योजना का लाभ ले रही महिलाएं पात्र हैं?</span><span class="faq-chevron">⌄</span></button><div class="faq-answer"><div class="faq-answer-inner"><div class="faq-answer-body">हाँ, विधवा, निराश्रित एवं दिव्यांग पेंशन लाभार्थी महिलाएं और SHG सदस्य भी इस योजना के लिए पात्र हैं (यदि वे आयकर/सरकारी नौकरी अयोग्यता में न आती हों)।</div></div></div></div>
+          <div class="faq-item"><button type="button" class="faq-question" aria-expanded="false"><span>क्या आधार में जन्मतिथि गलत होने पर पात्रता रद्द हो सकती है?</span><span class="faq-chevron">⌄</span></button><div class="faq-answer"><div class="faq-answer-inner"><div class="faq-answer-body">हाँ, आयु सत्यापन आधार/मतदाता रिकॉर्ड से होता है। आवेदन से पहले जन्मतिथि सही करवा लें ताकि 1 जनवरी 2027 को 18–60 वर्ष की शर्त साफ़ दिखे।</div></div></div></div>
         </div>
       </section>
 
